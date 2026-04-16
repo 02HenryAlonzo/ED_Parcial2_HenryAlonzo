@@ -32,8 +32,7 @@ El programa permite al usuario interactuar con la lista a través de un menú co
 
 ## Video Explicativo
 
-> 🎥 **Enlace al video:** *(pendiente de agregar)*
-
+> 🎥 **Enlace al video:** *[Haz Clic Aquí Para Ver el Video!](https://universidaddavincid-my.sharepoint.com/:v:/g/personal/202503003_estudiante_udv_edu_gt/IQDxoK5h48F7SLhUFn9KUn-GAVo3x76GTm04UySdo1vyimU?e=FX12Ma&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)*
 ---
 
 ## Instrucciones de Compilación y Ejecución
